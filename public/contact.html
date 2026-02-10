@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title> Home WebPage </title>
+        <script type="module" src="test.mjs"></script>
+
+        <link href="styles.css" rel="stylesheet" />
+        <link href="tokens.css" rel="stylesheet" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Texturina:ital,opsz,wght@0,12..72,100..900;1,12..72,100..900&display=swap" rel="stylesheet"/>
+    </head>
+
+    <body>
+        <form id="contact-form" novalidate>
+            <label class="form-label" for="email"> Email </label>
+            <input type="email" id="email" name="email" placeholder="xxx@gmail.com" required />
+
+            <fieldset id="role-fieldset">
+                <legend class="form-label"> What best describes yourself? </legend>
+
+                <label for="student"> Student
+                    <input type="checkbox" id="student" name="description" value="student" />
+                </label>
+                <label for="professional"> Professional
+                    <input type="checkbox" id="professional" name="description" value="professional" />
+                </label>
+                <label for="other" id="other-label"> Other
+                    <input type="checkbox" id="other" name="description" value="other" />
+                </label>
+            </fieldset>
+
+            <label class="form-label" for="message"> Message </label>
+            <textarea id="message" name="message" placeholder="Enter your message here..." required></textarea>
+
+            <input type="submit" value="Submit" />
+        </form>
+        <script type="module" src="header.mjs"></script>
+        <script type="module" src="contact.mjs"> </script>
+    </body>
+</html>

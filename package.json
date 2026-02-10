@@ -1,0 +1,24 @@
+{
+  "name": "csc-437-lab",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/mattphanm/CSC-437-Lab#readme",
+  "bugs": {
+    "url": "https://github.com/mattphanm/CSC-437-Lab/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mattphanm/CSC-437-Lab.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "http-server -p 3000"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}
